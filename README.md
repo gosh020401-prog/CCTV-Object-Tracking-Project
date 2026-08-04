@@ -32,9 +32,9 @@ CCTV 영상 기반의 객체 추적(Tracking) 및 PID 제어 시스템 프로젝
 
 ## 개발환경
 
-| <img src="https://github.com/user-attachments/assets/7257a958-0744-4cce-993d-581e430f33c5" width="140"><br>**Python** | <img src="https://github.com/user-attachments/assets/19e2c328-1b8f-4bc8-b1af-df7ab49c042d" width="140"><br>**YOLOv11** | <img src="https://github.com/user-attachments/assets/df2251e4-3cd7-4ae6-a9c9-27b616eb6240" width="140"><br>**OpenCV** | <img src="https://github.com/user-attachments/assets/24924b5e-2daa-4139-9ddf-56d757df4174" width="140"><br>**NVIDIA CUDA** |
-| :---: | :---: | :---: | :---: |
-| 메인 개발 언어 | 객체 탐지 모델 | 실시간 영상 처리 | GPU 연산 가속 |
+| <img src="https://github.com/user-attachments/assets/7257a958-0744-4cce-993d-581e430f33c5" width="140"><br>**Python** | <img src="https://github.com/user-attachments/assets/19e2c328-1b8f-4bc8-b1af-df7ab49c042d" width="140"><br>**YOLOv11** | <img src="https://github.com/user-attachments/assets/df2251e4-3cd7-4ae6-a9c9-27b616eb6240" width="140"><br>**OpenCV** | <img src="https://github.com/user-attachments/assets/24924b5e-2daa-4139-9ddf-56d757df4174" width="140"><br>**NVIDIA CUDA** | <img src="https://github.com/user-attachments/assets/f1403458-9d97-4c2c-ba74-1bcbb05d88b0" width="140"><br>**PySide6** |
+| :---: | :---: | :---: | :---: | :---: |
+| 메인 개발 언어 | 객체 탐지 모델 | 실시간 영상 처리 | GPU 연산 가속 | GUI 인터페이스 |
 
 <br>
 
