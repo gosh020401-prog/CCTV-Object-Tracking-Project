@@ -54,7 +54,7 @@ CCTV 영상 기반의 객체 추적(Tracking) 및 PID 제어 시스템 프로젝
 ## Clone code
 
 ```bash
-git clone https://github.com/gosh020401-prog/project.git
+git clone https://github.com/gosh020401-prog/CCTV-Object-Tracking-Project.git
 ```
 
 ## Prerequite
